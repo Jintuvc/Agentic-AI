@@ -1,0 +1,31 @@
+# Computer Vision
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+
+# Depth Estimation (Depth Anything V2 - metric, indoor-optimised)
+torch>=2.0.0
+torchvision>=0.15.0
+timm>=0.9.0
+transformers>=4.40.0
+huggingface_hub>=0.20.0
+
+# LLM (local via Ollama)
+ollama>=0.4.0
+
+# MCP Server
+mcp>=1.0.0
+starlette>=0.27.0
+uvicorn>=0.24.0
+
+# Frontend
+gradio>=4.44.0
+
+# Voice
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.14
+pyttsx3>=2.90
+
+# Utilities
+numpy>=1.24.0
+python-dotenv>=1.0.0
+requests>=2.31.0
